@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: oro-valley-az-85755-kba4
+    env: static
+    staticPublishPath: public
+    buildCommand: ""
